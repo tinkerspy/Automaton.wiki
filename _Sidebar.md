@@ -14,7 +14,7 @@
   * [Contributed](Contributed)
   * [Examples](/tinkerspy/Automaton/wiki#examples)
 * **Tools**
-  * [Machine template editor](http://wolkendek.nl/atm/)
+  * [Machine template editor](https://machine-editor.thesteinfelds.org/)
 * **Extensions**
   * [Automaton Esp8266](/tinkerspy/Automaton-Esp8266/wiki)
   * [Automaton Servo](/tinkerspy/Automaton-Servo)
